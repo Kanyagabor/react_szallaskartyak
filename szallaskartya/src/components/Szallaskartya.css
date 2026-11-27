@@ -1,0 +1,19 @@
+.kartya{
+    border: 1px solid black;
+    border-radius: 5px;
+    background-color: white;
+    margin: 15px;
+    padding: 10px;
+    padding-top: 30px;
+}
+.lastminute{
+    position: relative;
+    top: 6px;
+    left: 6px;
+    
+    background-color: green;
+    border-radius: 5px;
+    color: white;
+    width:fit-content;
+    padding: 5px;
+}

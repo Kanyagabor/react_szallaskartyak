@@ -1,0 +1,3 @@
+function kedvezmeny(ar, kedvezmeny){
+    
+}
